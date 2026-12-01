@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* Terminal theme. One dark palette; every component uses these tokens (bg-bg, text-fg, border-line, text-green ...). */
+@theme {
+  --color-bg: #070a0f;
+  --color-surface: #0d121a;
+  --color-surface-2: #131a24;
+  --color-line: #1e2733;
+  --color-line-strong: #2b3644;
+  --color-fg: #d7dee7;
+  --color-fg-strong: #f3f6f9;
+  --color-muted: #8794a3;
+  --color-dim: #5b6776;
+  --color-green: #3fdc85;
+  --color-green-dim: #1f7a4a;
+  --color-blue: #5ab0ff;
+  --color-amber: #f0b849;
+  --color-magenta: #d2a8ff;
+  --color-red: #ff6b6b;
+  --color-cyan: #56d4dd;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --animate-blink: blink 1.1s step-end infinite;
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-bg);
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-green) 35%, transparent);
+  color: var(--color-fg-strong);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Subtle scanline + grid texture used on the page background. */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 55%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
+}
+
+/* Lenis smooth scrolling */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
