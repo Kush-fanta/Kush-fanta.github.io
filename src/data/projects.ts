@@ -65,7 +65,7 @@ export const projects: Project[] = [
       "AI answers with verified citations",
       "Taal player from real tabla recordings",
     ],
-    links: { live: undefined },
+    links: { live: "https://bejewelled-cuchufli-f1d630.netlify.app/" },
     images: [
       { src: "/projects/meendh/raga.webp", alt: "Meendh raga page for Yaman with swaras and sources" },
       { src: "/projects/meendh/home.webp", alt: "Meendh home page with the taal ring hero" },

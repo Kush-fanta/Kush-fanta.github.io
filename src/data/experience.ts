@@ -20,6 +20,17 @@ export const experience: Role[] = [
     current: true,
     projects: [
       {
+        name: "Political Dashboard — Constituency Intelligence Platform",
+        period: "Sep 2026 – Present",
+        points: [
+          "Built a mobile-first Next.js and FastAPI dashboard covering 227 assembly constituencies across Goa, Punjab and Uttarakhand, with party-coloured maps, constituency snapshots and side-by-side seat comparison.",
+          "Engineered Google Drive, Docs and Sheets ingestion that parses seat documents into versioned snapshots (vote shares, demographics, aspirants, seat calls) and 1,100+ linked leader profiles.",
+          "Integrated NewsCore and Nexus news feeds with constituency tagging, plus OpenRouter-powered daily AI summaries for opposition tracking, seat calls and political updates.",
+          "Shipped on Cloud Run and PostgreSQL with Google OAuth/JWT role-based access, Secret Manager and CI-gated deployments backed by 47 automated test files.",
+        ],
+        stack: ["Next.js", "FastAPI", "PostgreSQL", "Cloud Run", "OpenRouter", "Google Workspace APIs"],
+      },
+      {
         name: "NR Dashboard — Government Scheme Analytics Platform",
         period: "Jun 2026 – Present",
         points: [

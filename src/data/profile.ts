@@ -9,7 +9,7 @@ export const profile = {
   pitch:
     "I build AI systems that ship: multi-agent pipelines, RAG and text-to-SQL agents, and the dashboards and APIs around them.",
   bio: [
-    "I'm a Computer Science graduate of IIIT Nagpur and a Software Engineer at Kamakhya Analytics, where I build policy-intelligence and government-scheme analytics platforms with Next.js, React, FastAPI and MongoDB.",
+    "I'm a Computer Science graduate of IIIT Nagpur and a Software Engineer at Kamakhya Analytics, where I build policy-intelligence, constituency-intelligence and government-scheme analytics platforms with Next.js, React, FastAPI, PostgreSQL and MongoDB.",
     "Before that I built Varnam at Varahe Analytics: a multi-agent system that takes a brief through scripting, storyboarding, voice-over, visuals, rendering and QC. On my own time I build LLM apps end to end, from retrieval and agents to deployment, and Meendh, a sourced encyclopedia of Indian classical music with an AI guide.",
   ],
   location: "Bhopal, India",
@@ -22,7 +22,7 @@ export const profile = {
   siteUrl: "https://kush-fanta.github.io",
   stats: [
     { value: 14, suffix: "", label: "projects on this site" },
-    { value: 3, suffix: "", label: "production platforms at work" },
+    { value: 4, suffix: "", label: "production platforms at work" },
     { value: 2500, suffix: "+", label: "raga pages in Meendh" },
     { value: 300, suffix: "+", label: "DSA problems solved" },
   ],
